@@ -12,17 +12,17 @@ This repository contains the official implementation of a progressive multimodal
 The primary goal is to address the severe class imbalance and visual similarity challenges in dermoscopic images by integrating **clinical metadata** (patient age, sex, and lesion localization) and applying **model ensembling**.
 
 ## 📂 Repository Structure
-The code for all nine models is organized into five groups, corresponding to the progressive methodology of the paper:
+The code for all nine models:
 
 ```text
-├── data_preprocessing/          # Scripts for image and metadata preprocessing
-├── models/
-│   ├── group1_image_only/       # Model 1 & 2: DenseNet121 (Frozen & Fine-Tuned)
-│   ├── group2_architecture_exploration/ # Model 3, 4, 5: ConvNeXt, InceptionResNetV2, EfficientNetB0
-│   ├── group3_finetuning/       # Model 6: EfficientNetB1 with Fine-Tuning
-│   ├── group4_multimodal/       # Model 7 & 8: Metadata Fusion (EfficientNetB1 & ConvNeXt-Tiny)
-│   └── group5_ensemble/         # Model 9: Final Ensemble (Averaging of Models 7 & 8)
-└── results/                     # Confusion matrices and evaluation outputs
+        # Scripts for image and metadata preprocessing
+
+     # Model 1 & 2: DenseNet121 (Frozen & Fine-Tuned)
+ # Model 3, 4, 5: ConvNeXt, InceptionResNetV2, EfficientNetB0
+     # Model 6: EfficientNetB1 with Fine-Tuning
+       # Model 7 & 8: Metadata Fusion (EfficientNetB1 & ConvNeXt-Tiny)
+       # Model 9: Final Ensemble (Averaging of Models 7 & 8)
+                   # Confusion matrices and evaluation outputs
 ✨ Key Features
 Image-Only Baselines: DenseNet121, ConvNeXt-Small, InceptionResNetV2, EfficientNetB0, EfficientNetB1.
 
@@ -105,13 +105,6 @@ Please ensure the dataset is placed in a directory named ham10000_data/ before r
 📝 Citation
 If you use this code or find our work helpful, please cite our paper:
 
-bibtex
-@article{ghiyabi2026multimodal,
-  title={A Progressive Multimodal Deep Learning Framework for Skin Lesion Classification: Integrating Clinical Metadata and Model Ensembling on the HAM10000 Dataset},
-  author={Ghiyabi, Elahe},
-  journal={[Journal Name]},
-  year={2026}
-}
 📧 Contact
 Elahe Ghiyabi
 Department of Biomedical Engineering, University of Tabriz, Iran
